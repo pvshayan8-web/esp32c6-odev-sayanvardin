@@ -1,4 +1,4 @@
-![Şematik](fotolar/odev_baslik.png) 
+![Başlık](fotolar/odev_baslik.jpg) 
 
 
 # ESP32-C6 Geliştirme Kartı - Şayan Vardin
